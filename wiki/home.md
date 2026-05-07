@@ -1,20 +1,27 @@
 ---
 type: synthesis
-status: seed
+status: active
 created: 2026-05-07
 updated: 2026-05-07
-source_count: 0
+source_count: 27
 ---
 
 # Interview Wiki Home
 
-This wiki is the compiled layer for interview-prep knowledge. Add raw source files under `raw/`, then ask the LLM to ingest them into linked pages.
+This wiki is the compiled layer for AI and large-model interview preparation. The raw source layer remains under `raw/`; generated knowledge lives under `wiki/`.
 
-Start with:
+## Start Here
 
+- [[topics/ai-and-llm]]
+- [[topics/llm-application-development]]
+- [[topics/agent-systems]]
+- [[topics/ai-coding]]
+- [[topics/spring-ai]]
+
+## Maintenance
+
+- [[sources/README]]
 - [[topics/README]]
 - [[concepts/README]]
 - [[questions/README]]
-- [[sources/README]]
 - [[gaps]]
-
