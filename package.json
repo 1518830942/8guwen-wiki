@@ -1,0 +1,15 @@
+{
+  "name": "8guwen-wiki",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LLM-maintained Markdown wiki scaffold for interview-prep knowledge.",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate-wiki.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
+
