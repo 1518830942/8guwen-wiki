@@ -1,5 +1,7 @@
 # 8guwen Wiki
 
+> LLM-maintained interview-prep wiki — compiles raw source material into a cross-linked Markdown knowledge base.
+
 This repository implements the LLM Wiki pattern from `llm-wiki.md` for interview-prep knowledge. Raw source files go into `raw/`; the LLM maintains the compiled Markdown wiki under `wiki/`.
 
 ## How To Use
